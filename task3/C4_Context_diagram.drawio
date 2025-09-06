@@ -1,0 +1,103 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="C4_Context" id="ctx123">
+    <mxGraphModel dx="1149" dy="1474" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="C4 Context: MVP открытия депозитов онлайн" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="430" y="-50" width="400" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="new_client" value="Новый клиент&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Потенциальный клиент банка, который хочет открыть депозит" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="80" y="80" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="existing_client" value="Клиент банка&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Действующий клиент с доступом к интернет-банку" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="340" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="call_center_manager" value="Менеджер&lt;br&gt;кол-центра&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Консультирует клиентов по депозитам" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="980" y="100" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="back_office_manager" value="Менеджер&lt;br&gt;бэк-офиса&lt;br&gt;[Person]&lt;br&gt;&lt;br&gt;Обрабатывает заявки на депозиты" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="980" y="220" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="deposit_system" value="Система открытия&lt;br&gt;депозитов MVP&lt;br&gt;[Software System]&lt;br&gt;&lt;br&gt;Позволяет клиентам подавать заявки на депозиты через сайт и интернет-банк" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#6699cc;fontSize=12;fontStyle=1;align=center" parent="1" vertex="1">
+          <mxGeometry x="450" y="180" width="200" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="sms_gateway" value="СМС-шлюз&#xa;&#xa;[External System]&#xa;&#xa;Отправляет СМС-уведомления клиентам" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#999999;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="480" y="350" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="telecom" value="Телеком-оператор&#xa;&#xa;[External System]&#xa;&#xa;Доставляет СМС-сообщения" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#999999;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="480" y="470" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="branches" value="Отделения банка&#xa;&#xa;[External System]&#xa;&#xa;Идентификация новых клиентов и оформление документов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#999999;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="300" y="470" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow_new_client" value="Подает заявку на депозит&#xa;через сайт с ФИО и телефоном" style="endArrow=classic;html=1;rounded=0;fontSize=10" parent="1" source="new_client" target="deposit_system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="140" as="sourcePoint" />
+            <mxPoint x="440" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_existing_client" value="Подает заявку на депозит&#xa;через интернет-банк" style="endArrow=classic;html=1;rounded=0;fontSize=10" parent="1" source="existing_client" target="deposit_system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="260" as="sourcePoint" />
+            <mxPoint x="440" y="230" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_to_call_center" value="Передает заявки новых клиентов&#xa;для консультации" style="endArrow=classic;html=1;rounded=0;fontSize=10" parent="1" source="deposit_system" target="call_center_manager" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="210" as="sourcePoint" />
+            <mxPoint x="970" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_to_back_office" value="Передает заявки на обработку&#xa;и подтверждение" style="endArrow=classic;html=1;rounded=0;fontSize=10" parent="1" source="deposit_system" target="back_office_manager" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="230" as="sourcePoint" />
+            <mxPoint x="970" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_to_sms" value="Отправляет СМС-уведомления&#xa;о статусе заявки" style="endArrow=classic;html=1;rounded=0;fontSize=10" parent="1" source="deposit_system" target="sms_gateway" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="550" y="290" as="sourcePoint" />
+            <mxPoint x="550" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_sms_telecom" value="Использует для доставки СМС" style="endArrow=classic;html=1;rounded=0;fontSize=10" parent="1" source="sms_gateway" target="telecom" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="550" y="440" as="sourcePoint" />
+            <mxPoint x="550" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_client_branch" value="Приходит для идентификации&#xa;после консультации" style="endArrow=classic;html=1;rounded=0;fontSize=10;dashed=1" parent="1" source="new_client" target="branches" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="190" as="sourcePoint" />
+            <mxPoint x="300" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_feedback_new" value="Получает список депозитов&#xa;и подтверждения" style="endArrow=classic;html=1;rounded=0;fontSize=10;dashed=1" parent="1" source="deposit_system" target="new_client" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="200" as="sourcePoint" />
+            <mxPoint x="230" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_feedback_existing" value="Получает персональные ставки&#xa;и статусы заявок" style="endArrow=classic;html=1;rounded=0;fontSize=10;dashed=1" parent="1" source="deposit_system" target="existing_client" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="240" as="sourcePoint" />
+            <mxPoint x="230" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_title" value="Легенда:" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="50" y="600" width="100" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_person" value="👤 Person - Пользователи системы" style="text;html=1;strokeColor=none;fillColor=#ffcc99;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="50" y="630" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_system" value="💻 Software System - Система в фокусе" style="text;html=1;strokeColor=none;fillColor=#b3d9ff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="270" y="630" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_external" value="📡 External System - Внешние системы" style="text;html=1;strokeColor=none;fillColor=#cccccc;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="490" y="630" width="200" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

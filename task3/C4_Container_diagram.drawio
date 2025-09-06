@@ -1,0 +1,170 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="C4_Container" id="cnt123">
+    <mxGraphModel dx="718" dy="421" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="C4 Container: MVP открытия депозитов - детализация контейнеров" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="450" y="10" width="500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="clients" value="Клиенты&#xa;&#xa;[Person]&#xa;&#xa;Новые и существующие клиенты банка" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="50" y="80" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="employees" value="Сотрудники банка&#xa;&#xa;[Person]&#xa;&#xa;Менеджеры кол-центра и бэк-офиса" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="1230" y="80" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="deposit_system_boundary" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6699cc;strokeWidth=2;dashed=1" parent="1" vertex="1">
+          <mxGeometry x="200" y="50" width="1000" height="650" as="geometry" />
+        </mxCell>
+        <mxCell id="deposit_system_label" value="Система открытия депозитов MVP [Software System]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#6699cc" parent="1" vertex="1">
+          <mxGeometry x="360" y="200" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="website" value="Веб-сайт&#xa;&#xa;[Web Application]&#xa;&#xa;PHP + React.js&#xa;&#xa;Предоставляет информацию о депозитах и форму подачи заявки для новых клиентов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#6699cc;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="550" y="80" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="internet_banking_boundary" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#66b3ff;strokeWidth=1;dashed=1" parent="1" vertex="1">
+          <mxGeometry x="400" y="250" width="280" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="internet_banking_label" value="Интернет-банк [Container]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=1;fontColor=#66b3ff" parent="1" vertex="1">
+          <mxGeometry x="410" y="260" width="150" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="web_interface" value="Веб-интерфейс&#xa;&#xa;ASP.NET MVC 4.5&#xa;&#xa;Интерфейс для подачи заявок на депозиты" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce6ff;strokeColor=#66b3ff;fontSize=9;align=center" parent="1" vertex="1">
+          <mxGeometry x="420" y="280" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="web_database" value="База данных&#xa;интернет-банка&#xa;&#xa;MS SQL Server&#xa;&#xa;Хранит заявки и сессии пользователей" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce6ff;strokeColor=#66b3ff;fontSize=9;align=center" parent="1" vertex="1">
+          <mxGeometry x="550" y="280" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="web_api" value="API слой&#xa;&#xa;ASP.NET Web API&#xa;&#xa;Обработка бизнес-логики заявок" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce6ff;strokeColor=#66b3ff;fontSize=9;align=center" parent="1" vertex="1">
+          <mxGeometry x="485" y="370" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="call_center_system" value="Система кол-центра&#xa;&#xa;[Container]&#xa;&#xa;React.js + Java Spring Boot + PostgreSQL&#xa;&#xa;Микросервисная система для управления заявками" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#6699cc;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="720" y="250" width="160" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="abs_boundary" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#66b3ff;strokeWidth=1;dashed=1" parent="1" vertex="1">
+          <mxGeometry x="900" y="380" width="280" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="abs_label" value="АБС [Container]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=1;fontColor=#66b3ff" parent="1" vertex="1">
+          <mxGeometry x="910" y="390" width="100" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="abs_client" value="Desktop клиент&#xa;&#xa;Delphi&#xa;&#xa;Интерфейс для сотрудников бэк-офиса" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce6ff;strokeColor=#66b3ff;fontSize=9;align=center" parent="1" vertex="1">
+          <mxGeometry x="1060" y="400" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="abs_database" value="База данных АБС&#xa;&#xa;Oracle + PL-SQL&#xa;&#xa;Основная БД с бизнес-логикой банка" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce6ff;strokeColor=#66b3ff;fontSize=9;align=center" parent="1" vertex="1">
+          <mxGeometry x="920" y="405" width="110" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="abs_services" value="Сервисный слой&#xa;&#xa;PL-SQL процедуры&#xa;&#xa;Бизнес-логика обработки депозитов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cce6ff;strokeColor=#66b3ff;fontSize=9;align=center" parent="1" vertex="1">
+          <mxGeometry x="985" y="500" width="110" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="sms_service" value="СМС-сервис&#xa;&#xa;[Container]&#xa;&#xa;Сервис отправки СМС-уведомлений клиентам" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#6699cc;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="710" y="550" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="rates_service" value="Сервис ставок&#xa;&#xa;[Container - NEW]&#xa;&#xa;Java/.NET + MS SQL&#xa;&#xa;Управление ставками депозитов (замена Excel)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f7be;strokeColor=#52c41a;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="400" y="500" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="telecom" value="Телеком-оператор&#xa;&#xa;[External System]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#999999;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="720" y="750" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow_client_web" value="Просматривает депозиты,&#xa;подает заявки [HTTPS]" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="clients" target="website" edge="1">
+          <mxGeometry x="-0.3112" y="-29" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="115" as="sourcePoint" />
+            <mxPoint x="220" y="280" as="targetPoint" />
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_client_banking" value="Авторизуется, подает заявки&#xa;на депозиты [HTTPS]" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="clients" target="web_interface" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="180" y="125" as="sourcePoint" />
+            <mxPoint x="410" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_web_api" value="API вызовы" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="web_interface" target="web_api" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="475" y="360" as="sourcePoint" />
+            <mxPoint x="540" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_api_db" value="SQL запросы" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="web_api" target="web_database" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="380" as="sourcePoint" />
+            <mxPoint x="580" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_web_call" value="Передает заявки&#xa;новых клиентов" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="website" target="call_center_system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="380" y="300" as="sourcePoint" />
+            <mxPoint x="710" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_banking_abs" value="Передает заявки&#xa;на обработку [Database]" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="web_api" target="abs_database" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="605" y="400" as="sourcePoint" />
+            <mxPoint x="1040" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_call_abs" value="Обновляет статусы заявок" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="call_center_system" target="abs_database" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="880" y="320" as="sourcePoint" />
+            <mxPoint x="1040" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_abs_client_db" value="SQL запросы" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="abs_client" target="abs_database" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1040" y="445" as="sourcePoint" />
+            <mxPoint x="1070" y="445" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_abs_db_services" value="Вызов процедур" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="abs_database" target="abs_services" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1105" y="490" as="sourcePoint" />
+            <mxPoint x="1040" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_abs_sms" value="Отправка уведомлений" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="abs_services" target="sms_service" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="975" y="530" as="sourcePoint" />
+            <mxPoint x="870" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_sms_telecom" value="HTTP API" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="sms_service" target="telecom" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="790" y="490" as="sourcePoint" />
+            <mxPoint x="790" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_rates_abs" value="Синхронизация ставок" style="endArrow=classic;html=1;rounded=0;fontSize=9;strokeColor=#52c41a" parent="1" source="rates_service" target="abs_database" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="550" y="550" as="sourcePoint" />
+            <mxPoint x="1040" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_rates_web" value="Получение актуальных ставок" style="endArrow=classic;html=1;rounded=0;fontSize=9;strokeColor=#52c41a" parent="1" source="rates_service" target="web_api" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="470" y="490" as="sourcePoint" />
+            <mxPoint x="540" y="440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_employees_abs" value="Обрабатывает заявки,&#xa;управляет ставками" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="employees" target="abs_client" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1220" y="125" as="sourcePoint" />
+            <mxPoint x="1030" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_employees_call" value="Консультируют клиентов" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="employees" target="call_center_system" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1220" y="115" as="sourcePoint" />
+            <mxPoint x="890" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_container" value="💻 Container - Компонент системы" style="text;html=1;strokeColor=none;fillColor=#b3d9ff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="50" y="750" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_new" value="✨ NEW - Новый компонент" style="text;html=1;strokeColor=none;fillColor=#d9f7be;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="250" y="750" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_detailed" value="🔍 Детализированы: Интернет-банк и АБС" style="text;html=1;strokeColor=none;fillColor=#fff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="420" y="750" width="200" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
