@@ -1,0 +1,164 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.17 Chrome/128.0.6613.36 Electron/32.0.1 Safari/537.36" version="24.7.17">
+  <diagram name="C4_Container_Rates" id="cnt_rates123">
+    <mxGraphModel dx="1094" dy="1542" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="C4 Container: Передача ставок в кол-центры - детализация контейнеров" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="450" y="-50" width="500" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="clients" value="Клиенты банка&#xa;&#xa;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="1050" y="410" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="internal_staff" value="Сотрудники&#xa;кол-центра&#xa;&#xa;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="1230" y="80" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="partner_staff" value="Сотрудники&#xa;партнёра&#xa;&#xa;[Person]" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffcc99;strokeColor=#d79b00;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="1230" y="200" width="100" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rates_system_boundary" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6699cc;strokeWidth=2;dashed=1" parent="1" vertex="1">
+          <mxGeometry x="200" y="-10" width="450" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="rates_system_label" value="Система распределения ставок [Software System]" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;whiteSpace=wrap;rounded=0;fontSize=12;fontStyle=1;fontColor=#6699cc" parent="1" vertex="1">
+          <mxGeometry x="210" width="300" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="api_gateway" value="API Gateway&#xa;&#xa;[Container]&#xa;&#xa;Маршрутизация запросов и аутентификация" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#6699cc;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="510" y="35" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="rates_service" value="Rates Service&#xa;&#xa;[Container]&#xa;&#xa;Java/.NET&#xa;&#xa;Основной сервис управления ставками" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#6699cc;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="210" y="35" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="distribution_service" value="Distribution Service&#xa;&#xa;[Container - NEW]&#xa;&#xa;Java/.NET&#xa;&#xa;Сервис распределения ставок в кол-центры" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f7be;strokeColor=#52c41a;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="380" y="100" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="file_export_service" value="File Export Service&#xa;&#xa;[Container - NEW]&#xa;&#xa;Генерация файлов со ставками для партнёра" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f7be;strokeColor=#52c41a;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="370" y="220" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="scheduler" value="Task Scheduler&#xa;&#xa;[Container - NEW]&#xa;&#xa;Планировщик задач для автоматической генерации файлов" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f7be;strokeColor=#52c41a;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="300" y="350" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="rates_database" value="Rates Database&#xa;&#xa;[Container]&#xa;&#xa;MS SQL Server&#xa;&#xa;Хранение ставок и конфигураций" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#b3d9ff;strokeColor=#6699cc;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="520" y="220" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="cache_service" value="Cache Service&#xa;&#xa;[Container - NEW]&#xa;&#xa;Redis&#xa;&#xa;Кэширование ставок для быстрого доступа" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f7be;strokeColor=#52c41a;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="200" y="250" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="sftp_server" value="SFTP Server&lt;br&gt;[Container - NEW]&lt;br&gt;&lt;br&gt;Файловый сервер для передачи ставок партнёру" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f7be;strokeColor=#52c41a;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="520" y="550" width="140" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="internal_call_center" value="Кол-центр банка&#xa;&#xa;[External System]&#xa;&#xa;React.js + Java + PostgreSQL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#999999;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="700" y="80" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="partner_call_center" value="Партнёрская система&#xa;кол-центра&#xa;&#xa;[External System]&#xa;&#xa;Внешняя система партнёра" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#cccccc;strokeColor=#999999;fontSize=11;align=center" parent="1" vertex="1">
+          <mxGeometry x="700" y="200" width="160" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="monitoring_service" value="Monitoring Service&#xa;&#xa;[Container - NEW]&#xa;&#xa;Мониторинг доставки файлов и работы API" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d9f7be;strokeColor=#52c41a;fontSize=10;align=center" parent="1" vertex="1">
+          <mxGeometry x="520" y="340" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow_clients_internal" value="Звонки" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="clients" target="internal_call_center" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="110" as="sourcePoint" />
+            <mxPoint x="690" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_clients_partner" value="Звонки" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="clients" target="partner_call_center" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="160" y="130" as="sourcePoint" />
+            <mxPoint x="690" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_api_internal" value="REST API&#xa;ставки в реальном времени" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="api_gateway" target="internal_call_center" edge="1">
+          <mxGeometry x="1" y="55" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="135" as="sourcePoint" />
+            <mxPoint x="690" y="120" as="targetPoint" />
+            <mxPoint x="7" y="2" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_api_rates" value="HTTP/gRPC" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="api_gateway" target="rates_service" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="135" as="sourcePoint" />
+            <mxPoint x="360" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_rates_distribution" value="HTTP" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="rates_service" target="distribution_service" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="500" y="140" as="sourcePoint" />
+            <mxPoint x="510" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_distribution_db" value="SQL" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="distribution_service" target="rates_database" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="190" as="sourcePoint" />
+            <mxPoint x="580" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_rates_cache" value="Redis Protocol" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="rates_service" target="cache_service" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430" y="190" as="sourcePoint" />
+            <mxPoint x="430" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_scheduler_export" value="Trigger" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="scheduler" target="file_export_service" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="260" as="sourcePoint" />
+            <mxPoint x="360" y="260" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_export_rates" value="Get rates" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="file_export_service" target="rates_service" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="430" y="210" as="sourcePoint" />
+            <mxPoint x="430" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_export_sftp" value="Upload files" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="file_export_service" target="sftp_server" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="370" y="310" as="sourcePoint" />
+            <mxPoint x="280" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_sftp_partner" value="SFTP Download" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="sftp_server" target="partner_call_center" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="560" as="sourcePoint" />
+            <mxPoint x="690" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_monitoring_distribution" value="Health checks" style="endArrow=classic;html=1;rounded=0;fontSize=9;dashed=1" parent="1" source="monitoring_service" target="distribution_service" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="580" y="330" as="sourcePoint" />
+            <mxPoint x="580" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_monitoring_sftp" value="File delivery status" style="endArrow=classic;html=1;rounded=0;fontSize=9;dashed=1" parent="1" source="monitoring_service" target="sftp_server" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="520" y="380" as="sourcePoint" />
+            <mxPoint x="350" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_internal_staff_system" value="Использует ставки" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="internal_staff" target="internal_call_center" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1220" y="115" as="sourcePoint" />
+            <mxPoint x="870" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow_partner_staff_system" value="Использует ставки" style="endArrow=classic;html=1;rounded=0;fontSize=9" parent="1" source="partner_staff" target="partner_call_center" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1220" y="235" as="sourcePoint" />
+            <mxPoint x="870" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_container" value="💻 Container - Компонент системы" style="text;html=1;strokeColor=none;fillColor=#b3d9ff;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="50" y="750" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_new" value="✨ NEW - Новые компоненты" style="text;html=1;strokeColor=none;fillColor=#d9f7be;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="250" y="750" width="150" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_external" value="📡 External System - Внешние системы" style="text;html=1;strokeColor=none;fillColor=#cccccc;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="420" y="750" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tech_note" value="Технологии:&#xa;• REST API для внутреннего кол-центра&#xa;• SFTP для партнёрского кол-центра&#xa;• Redis для кэширования&#xa;• Планировщик для автоматизации" style="text;html=1;strokeColor=#d6b656;fillColor=#fff2cc;align=left;verticalAlign=top;whiteSpace=wrap;rounded=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="50" y="630" width="200" height="100" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
